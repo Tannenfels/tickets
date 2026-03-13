@@ -1,0 +1,3 @@
+CREATE USER `admin` WITH PASSWORD 'admin';
+CREATE DATABASE tickets;
+GRANT ALL PRIVILEGES ON DATABASE tickets TO `admin`;
