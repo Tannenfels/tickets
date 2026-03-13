@@ -18,6 +18,7 @@ return new class extends Migration
             $table->text('text');
             $table->string('status')->default('new');
             $table->timestamp('manager_response_at')->nullable();
+            $table->string('attachment_path')->nullable();
             $table->timestamps();
 
             $table->foreign('customer_id')->references('id')->on('customers');
